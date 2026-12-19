@@ -232,5 +232,5 @@ jobs:
           git fetch origin "$DEFAULT_BRANCH"
           git checkout -B version-update-temp "origin/$DEFAULT_BRANCH"
           git apply --index --3way "$RUNNER_TEMP/version-update.patch"
-          git commit -m "Update version number to ${RELEASE_TAG}"
+          git commit -m "chore(release): update version number to ${RELEASE_TAG}"
           git push origin HEAD:"$DEFAULT_BRANCH"
